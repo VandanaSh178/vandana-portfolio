@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Vandana Sharma</h1>
+        <p>Aspiring Full Stack Web Developer | Java | HTML | CSS | JavaScript | Python | SQL | DSA</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#project">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#connect">Contact</a>
+        </nav>
+    </header>
+   
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Vandana, a passionate and self-driven aspiring Web Developer.
+            I'm currently learning HTML, CSS, JS and Java. I enjoy solving algorithmic 
+            problems. I'm also exploring Data Analysis to strngthen my portfolio with real-world projects.
+        </p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li><strong>Web Portfolio Site</strong> - Created a personal portfolio using HTML, CSS, JavaScript (this one!).</li>
+            <li><strong>Spotify Clone</strong> - Created a Spotify clone using HTML, CSS to have good graps on basics and implementing in real-world projects.</li>
+            <li><strong>Sales Data Dashboard</strong> - Analyzed large CSV files using Pandas and visualized with Matplotlib.</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>Languages: Python, Java, SQL, HTML, CSS, JavaScript</li>
+        <li>Libraries: Pandas, NumPy, Matplotlib</li>
+        <li>Tools: Git, VS Code, Excel</li>
+    </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: vandanasharma12b.jssp@gmail.com</p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/vandana-sharma-2baba6205" target="_blank">Connect on LinkedIn</a></p>
+        <form onsubmit="submitForm(event)">
+            <label for="message">Send a Message:</label><br>
+            <textarea id="message" rows="4" cols="40" placeholder="Type your message here..."></textarea><br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Vandana Sharma. All rights reserved.</p>
+        <button onclick="sayHello()">Click Me</button>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
